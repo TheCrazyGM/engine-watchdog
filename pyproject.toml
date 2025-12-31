@@ -1,0 +1,11 @@
+[project]
+name = "engine-watchdog"
+authors = [{ name = "TheCrazyGM", email = "thecrazygm@gmail.com" }]
+version = "0.1.1"
+description = "Engine Watchdog"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/TheCrazyGM/engine-watchdog"

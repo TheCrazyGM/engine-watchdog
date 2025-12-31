@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Hive Engine Watchdog every 5 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5min
+Unit=engine-watchdog.service
+
+[Install]
+WantedBy=timers.target

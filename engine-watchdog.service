@@ -1,0 +1,7 @@
+[Unit]
+Description=Hive Engine Watchdog
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/thecrazygm/bin/python/engine_watchdog.py --service engine.service
